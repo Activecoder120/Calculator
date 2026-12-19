@@ -1,0 +1,121 @@
+body {
+    display: flex;
+    background-color: lightslategray;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+.bigbox{
+    display: flex;
+    flex-direction: column;
+    /* border: 4px solid black; */
+    height: 75vh;
+    width: 30vw;
+    /* width: 100%; */
+    border-radius: 30px;
+    overflow: hidden;
+    background-color: lightblue;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    box-sizing: border-box;
+    padding: 10px;
+    min-width: 0;
+}
+
+#inputbox{
+    border-radius: 30px;
+    flex: 1 1 15%;
+    /* border: 1px solid black; */
+    /* overflow: hidden; */
+    min-width: 0;
+    display: flex;
+    box-sizing: border-box;
+}
+
+#displaybox {
+    width: 0%;
+    flex: 1 1 0;
+    font-size: xx-large;
+    text-align:right;
+    /* padding:0 15px; */
+    box-sizing: border-box;
+    background-color: gray;
+    color: white;
+    outline: none;
+    border-radius: 30px;
+    border: 2px solid #cbd5e1;
+    box-shadow:inset 0 3px 8px rgba(0, 0, 0, 0.5);
+}
+
+#main-container {
+    border-radius: 30px;
+    flex: 1 1 60%;
+    /* border: 1px solid black; */
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    gap: 1px;
+}
+
+#controlbtn {
+    flex: 1 1 20%;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: center;
+     
+}
+
+#controlbtn button{
+    flex: 1 1 auto;
+    border-radius: 30px;
+    box-sizing: border-box;
+    margin: 4px 4px;
+    background-color: #334155;
+    color: white;
+    font-weight: bold;
+    font-size: large;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.25);
+    appearance: none;
+    border: none;
+}
+
+
+.display {
+    flex: 1 1 80%;
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 4px;
+}
+
+.display div{
+    flex: 1 1 auto;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+}
+
+
+.display div button{
+    flex: 1 1 auto;
+    border-radius: 30px;
+    box-sizing: border-box;
+    margin: 4px 4px;
+    background-color: #334155;
+    color: white;
+    font-weight: bold;
+    font-size: large;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.25);
+    appearance: none;
+    border: none;
+}
+
